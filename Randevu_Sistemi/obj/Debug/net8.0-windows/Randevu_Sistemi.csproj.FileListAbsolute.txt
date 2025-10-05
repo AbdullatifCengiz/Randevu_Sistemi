@@ -1,0 +1,17 @@
+C:\Users\Latf\Desktop\c#\Randevu_Sistemi\Randevu_Sistemi\bin\Debug\net8.0-windows\Randevu_Sistemi.exe
+C:\Users\Latf\Desktop\c#\Randevu_Sistemi\Randevu_Sistemi\bin\Debug\net8.0-windows\Randevu_Sistemi.deps.json
+C:\Users\Latf\Desktop\c#\Randevu_Sistemi\Randevu_Sistemi\bin\Debug\net8.0-windows\Randevu_Sistemi.runtimeconfig.json
+C:\Users\Latf\Desktop\c#\Randevu_Sistemi\Randevu_Sistemi\bin\Debug\net8.0-windows\Randevu_Sistemi.dll
+C:\Users\Latf\Desktop\c#\Randevu_Sistemi\Randevu_Sistemi\bin\Debug\net8.0-windows\Randevu_Sistemi.pdb
+C:\Users\Latf\Desktop\c#\Randevu_Sistemi\Randevu_Sistemi\obj\Debug\net8.0-windows\Randevu_Sistemi.Form1.resources
+C:\Users\Latf\Desktop\c#\Randevu_Sistemi\Randevu_Sistemi\obj\Debug\net8.0-windows\Randevu_Sistemi.csproj.GenerateResource.cache
+C:\Users\Latf\Desktop\c#\Randevu_Sistemi\Randevu_Sistemi\obj\Debug\net8.0-windows\Randevu_Sistemi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Latf\Desktop\c#\Randevu_Sistemi\Randevu_Sistemi\obj\Debug\net8.0-windows\Randevu_Sistemi.AssemblyInfoInputs.cache
+C:\Users\Latf\Desktop\c#\Randevu_Sistemi\Randevu_Sistemi\obj\Debug\net8.0-windows\Randevu_Sistemi.AssemblyInfo.cs
+C:\Users\Latf\Desktop\c#\Randevu_Sistemi\Randevu_Sistemi\obj\Debug\net8.0-windows\Randevu_Sistemi.csproj.CoreCompileInputs.cache
+C:\Users\Latf\Desktop\c#\Randevu_Sistemi\Randevu_Sistemi\obj\Debug\net8.0-windows\Randevu_Sistemi.sourcelink.json
+C:\Users\Latf\Desktop\c#\Randevu_Sistemi\Randevu_Sistemi\obj\Debug\net8.0-windows\Randevu_Sistemi.dll
+C:\Users\Latf\Desktop\c#\Randevu_Sistemi\Randevu_Sistemi\obj\Debug\net8.0-windows\refint\Randevu_Sistemi.dll
+C:\Users\Latf\Desktop\c#\Randevu_Sistemi\Randevu_Sistemi\obj\Debug\net8.0-windows\Randevu_Sistemi.pdb
+C:\Users\Latf\Desktop\c#\Randevu_Sistemi\Randevu_Sistemi\obj\Debug\net8.0-windows\Randevu_Sistemi.genruntimeconfig.cache
+C:\Users\Latf\Desktop\c#\Randevu_Sistemi\Randevu_Sistemi\obj\Debug\net8.0-windows\ref\Randevu_Sistemi.dll
